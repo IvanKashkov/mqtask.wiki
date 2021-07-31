@@ -3,7 +3,7 @@ Welcome to the mqtask wiki!
 Requirements:
 
 1. Read DB structure from ASCII file faster than 50 ms
-2. Support 2 queries (search by IP, search by city). Support throughput for 10 000 000 unique users per day (116 users per second) and 100 000 000 requests per day (1160 requests per second).
+2. Support 2 queries (search by IP, search by city). Support throughput for 10 000 000 unique users per day (116 unique users per second) and 100 000 000 requests per day (1160 requests per second).
 
 To run solution just run run_web_apps.cmd
 
